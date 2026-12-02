@@ -1,0 +1,13 @@
+{
+ "raw_error_rate": 0.1076923076923077,
+ "repaired_error_rate": 0.07777777777777778,
+ "verified_share": 0.45897435897435895,
+ "verified_errors": 0,
+ "pr_auc_detector": 0.8915753336633926,
+ "pr_auc_ocr_conf": 0.6296081247711756,
+ "review_effort_95": {
+  "Error detector (ours)": 0.21923076923076923,
+  "OCR confidence only": 0.2799145299145299,
+  "Random order": 0.5025641025641026
+ }
+}

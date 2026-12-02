@@ -44,3 +44,7 @@ python -m unittest discover tests      # OCR test only runs if tesseract is inst
 ```
 
 OCR output is cached in `data/ocr/`, so you don't need Tesseract unless you rebuild with `scripts/build_dataset.py`.
+
+## paper
+
+wrote up the method and results as a short paper: [docs/paper.pdf](docs/paper.pdf)
